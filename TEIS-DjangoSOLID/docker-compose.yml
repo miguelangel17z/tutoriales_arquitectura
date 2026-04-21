@@ -3,38 +3,25 @@ version: '3.8'
 services:
   db:
     image: postgres:15
-    volumes:
-      - postgres_data:/var/lib/postgresql/data
-    environment:
-      - POSTGRES_DB=tienda_db
-      - POSTGRES_USER=postgres
-      - POSTGRES_PASSWORD=secret_password
+    # ... configuración previa
 
-  web:
+  web_django:  # El Monolito (v1)
     build: .
-    # Usamos Gunicorn en lugar de runserver
-    # 'tienda_project' debe ser el nombre de la carpeta donde está wsgi.py
     command: gunicorn tienda_project.wsgi:application --bind 0.0.0.0:8000
-    volumes:
-      - .:/app
     depends_on:
       - db
-    environment:
-      - DB_NAME=tienda_db
-      - DB_USER=postgres
-      - DB_PASSWORD=secret_password
-      - DB_HOST=db
-      - DB_PORT=5432
-    # No hay 'ports' porque Django está detrás de Nginx
+
+  pagos_flask:  # Microservicio (v2) - Strangler Pattern
+    build: ./microservicio_pagos
+    ports:
+      - "5000:5000"  # Solo para pruebas iniciales, luego se puede quitar
 
   nginx:
-    image: nginx:1.25-alpine
+    image: nginx:1.25
     ports:
-      - "80:80"  # Nginx es el único expuesto
+      - "80:80"
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf
     depends_on:
-      - web
-
-volumes:
-  postgres_data:
+      - web_django
+      - pagos_flask
