@@ -1,0 +1,20 @@
+2026-04-20 19:23:27,221 - INFO - Watching for file changes with StatReloader
+2026-04-20 19:23:31,029 - INFO - [PAGO] Orden 12 procesada. Total: 238
+2026-04-20 19:23:31,029 - INFO - [INVENTARIO] Libro 'Meditaciones Metafisicas' stock actualizado: 8 \u2192 7
+2026-04-20 19:25:14,683 - INFO - [PAGO] Orden 13 procesada. Total: 297.5
+2026-04-20 19:25:14,683 - INFO - [INVENTARIO] Libro 'El tunel' stock actualizado: 5 \u2192 4
+2026-04-20 19:25:34,955 - INFO - [PAGO] Orden 14 procesada. Total: 238
+2026-04-20 19:25:34,956 - INFO - [INVENTARIO] Libro 'Meditaciones Metafisicas' stock actualizado: 7 \u2192 6
+
+2026-04-20 19:26:13,690 - INFO - [PAGO] Orden 15 procesada. Total: 178.5
+2026-04-20 19:26:13,690 - INFO - [INVENTARIO] Libro 'Misery' stock actualizado: 9 \u2192 8
+2026-04-20 19:26:29,317 - INFO - [PAGO] Orden 16 procesada. Total: 238
+2026-04-20 19:26:29,317 - INFO - [INVENTARIO] Libro 'Meditaciones Metafisicas' stock actualizado: 6 \u2192 5
+2026-04-20 19:30:48,104 - INFO - [PAGO] Orden 17 procesada. Total: 178.5
+2026-04-20 19:30:48,104 - INFO - [INVENTARIO] Libro 'Misery' stock actualizado: 10 \u2192 9
+2026-04-20 19:41:42,175 - INFO - C:\Users\migue\Documents\tutorial01\TEIS-DjangoSOLID\Tienda\settings.py changed, reloading.
+2026-04-20 19:41:42,942 - INFO - Watching for file changes with StatReloader
+2026-04-21 00:58:03,307 - INFO - Watching for file changes with StatReloader
+2026-04-21 00:59:21,060 - INFO - Watching for file changes with StatReloader
+2026-04-21 00:59:42,984 - WARNING - Not Found: /api/users/login
+2026-04-21 00:59:58,350 - WARNING - Method Not Allowed: /api/v1/comprar/
